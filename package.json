@@ -1,0 +1,14 @@
+{
+  "name": "mybridge-capture",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "auth": "node src/auth.js",
+    "capture": "node src/capture.js",
+    "inspect": "node src/inspect.js"
+  },
+  "dependencies": {
+    "playwright": "^1.55.0"
+  }
+}

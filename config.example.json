@@ -1,0 +1,23 @@
+{
+  "startUrl": "https://jp.mybridge.com/",
+  "userDataDir": ".auth/profile",
+  "browser": "edge",
+  "headless": false,
+  "chromiumSandbox": true,
+  "slowMo": 120,
+  "searchSelectors": [
+    "input[type=\"search\"]",
+    "input[placeholder*=\"検索\"]",
+    "input[aria-label*=\"検索\"]",
+    "[contenteditable=\"true\"]"
+  ],
+  "imageMinWidth": 220,
+  "imageMinHeight": 120,
+  "searchQueryLimit": 6,
+  "resultScrollAttempts": 12,
+  "resultScrollPixels": 720,
+  "waitAfterSearchMs": 2500,
+  "waitAfterOpenMs": 1800,
+  "waitAfterImageClickMs": 1200,
+  "downloadOriginalImages": true
+}
